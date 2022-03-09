@@ -1,8 +1,8 @@
 ## Problems with the current generation
 
-For simplicity of the implementation, in the current gen, when the crawler
-finds an alive node, it will remember the node ID and never send the node 
-with the same node ID again.
+For simplicity of the design and implementation, in the current gen, when the
+crawler finds an alive node, it will remember the node ID and never send the
+node with the same node ID again.
 
 This can't handle many scenarios.
 1. When the alive node adds the attributes in the next ENR, we will not know it.
