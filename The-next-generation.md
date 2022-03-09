@@ -17,8 +17,8 @@ So the assumption in the current gen is that.
 
 ### Prerequisite
 
-Assuming that we have a crawler which crawls the DHT and check if the node is
-alive or not but not check if it has seen the same node ID or not. If the check
+Assuming that we have a crawler which crawls the DHT and checks if the found node is
+alive or not but not check if it has seen the node ID before or not. If the check
 passes, it will send the node to the caller.
 
 ### Data structure
