@@ -1,7 +1,8 @@
 ## Problems with the current generation
 
-For simplicity of the implementation, when the crawler finds an alive node,
-it will remember the node and never send the same node again.
+For simplicity of the implementation, in the current gen, when the crawler
+finds an alive node, it will remember the node ID and never send the node 
+with the same node ID again.
 
 This can't handle many scenarios.
 1. When the alive node adds the attributes in the next ENR, we will not know it.
@@ -17,7 +18,8 @@ So the assumption in the current gen is that.
 ### Prerequisite
 
 Assuming that we have a crawler which crawls the DHT and check if the node is
-alive or not but not check if it has seen the same node ID or not.
+alive or not but not check if it has seen the same node ID or not. If the check
+passes, it will send the node to the caller.
 
 ### Data structure
 
